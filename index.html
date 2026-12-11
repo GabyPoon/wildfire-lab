@@ -246,12 +246,12 @@
     /* 3-Column Studio Grid */
     .studio-grid {
       display: grid;
-      grid-template-columns: 292px minmax(470px, 1fr) 392px;
+      grid-template-columns: 292px minmax(470px, 1fr) 540px;
       gap: 16px;
       align-items: start;
     }
 
-    @media (max-width: 1180px) {
+    @media (max-width: 1380px) {
       .studio-grid {
         grid-template-columns: 1fr;
       }
@@ -962,7 +962,7 @@
       background: transparent;
       color: #FAF4E1;
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 13px;
+      font-size: 12.5px;
       line-height: 21px;
       white-space: pre;
       overflow-x: auto;
@@ -1631,7 +1631,7 @@
       "                    nr, nc = r + dr, c + dc",
       "                    if 0 <= nr < rows and 0 <= nc < cols:",
       "                        if grid[nr][nc] == 1:",
-      "                            grid[nr][nc] = 2  # Bug: fire spreads again in the same step!",
+      "                            grid[nr][nc] = 2  # BUG",
       "    return next_grid"
     ].join("\n");
 
